@@ -14,7 +14,7 @@ id_pattern = re.compile(r'^-?\d+$')
 SESSION = environ.get("SESSION", "UHDFiletoLinksBot")
 API_ID = int(environ.get("API_ID", "23991460"))
 API_HASH = environ.get("API_HASH", "482b9c11ca28fdff8f0d3f9223ef0ac1")
-BOT_TOKEN = environ.get("BOT_TOKEN", "7795057248:AAH1EX8CTxxPW22rV0EJm3ibDf6pGpXIc8U")
+BOT_TOKEN = environ.get("BOT_TOKEN", "7795057248:AAGN-tSkP_vh38xDmAwd3ZxxVIkUC8QkaAI")
 
 
 PORT = int(environ.get("PORT", "8080"))
